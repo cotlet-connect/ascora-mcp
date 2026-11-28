@@ -102,6 +102,64 @@ python3 ascora_agent.py tools     # list Cotlet.dev tools
 python3 ascora_agent.py serve     # start the stdio MCP server (same as no argument)
 ```
 
+## What you can ask your AI to do in Ascora
+
+These are real jobs Ascora users asked about. Cotlet lets ChatGPT, Claude or any MCP client do them in your own signed-in Ascora account.
+
+### Scheduler and enquiries
+
+#### Can ChatGPT or Claude fill tomorrow's scheduler in Ascora for me?
+
+Yes. With Cotlet, your agent opens the Ascora scheduler, lists the unscheduled jobs and suggests a technician and time slot for each gap tomorrow. Nothing is booked until you say yes.
+
+Ask your agent: "List my unscheduled Ascora jobs and suggest a technician and time slot for each one tomorrow. Book only after my OK."
+
+As an API endpoint: Yes. Save the gap check as an endpoint in Cotlet and call it at 3 pm each day from n8n, Make or Zapier to get the list of jobs still unscheduled.
+
+#### Can ChatGPT or Claude sort my new enquiries in Ascora and turn them into quotes or jobs?
+
+Yes. Ascora runs enquiry, quote and job as one flow. With Cotlet, your agent reads today's new enquiries, says which need a site visit and prepares a quote or job for the rest. Nothing is created until you say yes.
+
+Ask your agent: "Read today's new Ascora enquiries, turn the simple ones into draft quotes or jobs and tell me which need a site visit."
+
+As an API endpoint: Yes. Save the enquiry check as an endpoint in Cotlet and call it every morning from n8n, Make or Zapier to get the new enquiries sorted by job type.
+
+### Quotes and invoices
+
+#### Can ChatGPT or Claude follow up my unanswered quotes in Ascora?
+
+Yes. With Cotlet, your agent lists the Ascora quotes older than 7 days with no answer and drafts a short follow-up for each customer. Nothing is sent until you say yes.
+
+Ask your agent: "List Ascora quotes older than 7 days with no answer and draft a short follow-up for each customer."
+
+As an API endpoint: Yes. Save the open-quote list as an endpoint in Cotlet and call it every Monday from n8n, Make or Zapier to see which quotes need a nudge.
+
+#### Can ChatGPT or Claude find completed jobs in Ascora that have no invoice yet?
+
+Yes. With Cotlet, your agent goes through the completed jobs in your signed-in Ascora account and lists the ones with no invoice, with the customer and job total. Creating the missing invoices waits until you say yes.
+
+Ask your agent: "Find completed Ascora jobs from this month with no invoice and list each with the customer and total."
+
+As an API endpoint: Yes. Save the missing-invoice list as an endpoint in Cotlet and call it every Friday from n8n, Make or Zapier to get it by email.
+
+#### Can AI match supplier invoices to Ascora jobs?
+
+Partly. Ascora imports invoices from supported suppliers, by manual or automatic import. With Cotlet, your agent reads the other supplier invoices, matches them to Ascora jobs by job number and lists the ones it could not place.
+
+Ask your agent: "Match this week's supplier invoices to Ascora jobs by job number and list the invoices that have no job."
+
+As an API endpoint: Yes. Save the matching step as an endpoint in Cotlet and call it every week from n8n, Make or Zapier to get the unmatched invoices.
+
+### Timesheets and payroll
+
+#### Can AI check Ascora timesheets before payroll?
+
+Yes. With Cotlet, your agent reads the week's timesheets in your signed-in Ascora account and flags missing or overlapping hours for each staff member. Nothing changes until you say yes.
+
+Ask your agent: "Check this week's Ascora timesheets and flag missing or overlapping hours for each staff member before I run payroll."
+
+As an API endpoint: Yes. Save the timesheet check as an endpoint in Cotlet and call it every Friday from n8n, Make or Zapier before payroll.
+
 ## Questions from Ascora users
 
 **Does Ascora have an API?**
