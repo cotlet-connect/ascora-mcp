@@ -144,7 +144,7 @@ As an API endpoint: Yes. Save the missing-invoice list as an endpoint in Cotlet 
 
 #### Can AI match supplier invoices to Ascora jobs?
 
-Partly. Ascora imports invoices from supported suppliers, by manual or automatic import. With Cotlet, your agent reads the other supplier invoices, matches them to Ascora jobs by job number and lists the ones it could not place.
+Yes. Ascora imports invoices from supported suppliers, by manual or automatic import. With Cotlet, your agent reads the other supplier invoices (from your signed-in email or supplier portals), matches them to Ascora jobs by job number and gives you a table with the ones it could not place. It only reads.
 
 Ask your agent: "Match this week's supplier invoices to Ascora jobs by job number and list the invoices that have no job."
 
